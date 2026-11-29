@@ -1,5 +1,5 @@
-import { type InputHTMLAttributes } from "react";
-// React.InputHTMLAttributes<HTMLInputElement>
+import type { InputHTMLAttributes } from "react";
+
 export function Input({
   type = "text",
   className = "",
