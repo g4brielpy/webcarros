@@ -21,6 +21,8 @@ export default function Home() {
           <CarCard />
           <CarCard />
           <CarCard />
+          <CarCard />
+          <CarCard />
         </section>
       </main>
     </div>
